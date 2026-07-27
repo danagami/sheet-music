@@ -74,6 +74,9 @@
       \Score
       \override SpacingSpanner.uniform-stretching = ##t
       \override SpacingSpanner.strict-note-spacing = ##t
+      \Staff
+    % Default is '(-2 . 2). This extends them 1 unit higher and lower:
+    \override BarLine.bar-extent = #'(-3 . 3)
     }
   }
 }
