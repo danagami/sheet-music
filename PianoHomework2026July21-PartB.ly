@@ -43,7 +43,7 @@
         f1 | a1:m | f1 |
         
         % Line 5 (2 measures, no extra spacer)
-        g2 c2 | c1 \bar "|."
+        c2 g2 | c1 \bar "|."
       }
     }
 
@@ -67,14 +67,14 @@
     }
   >>
   \layout {
-    indent = #0
+    indent = #01
     ragged-right = ##f
     ragged-last = ##f
     \context {
       \Score
       \override SpacingSpanner.uniform-stretching = ##t
       \override SpacingSpanner.strict-note-spacing = ##t
-      \Staff
+    %  \Staff
     % Default is '(-2 . 2). This extends them 1 unit higher and lower:
     \override BarLine.bar-extent = #'(-3 . 3)
     }
